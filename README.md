@@ -17,6 +17,9 @@ Jede Seite hat eine eigene Beschreibung im Ordner [docs/](docs/).
 | [mandel.html](mandel.html) | Mandelbrot-Menge mit Zoom | [docs/mandel.md](docs/mandel.md) |
 | [langton.html](langton.html) | Langton's Ant | [docs/langton.md](docs/langton.md) |
 | [primes.html](primes.html) | Ulam-Spirale und Sieb des Eratosthenes | [docs/primes.md](docs/primes.md) |
+| [fourier.html](fourier.html) | Fourier-Epizykel: Kreise zeichnen eine Kurve nach | [docs/fourier.md](docs/fourier.md) |
+| [attractors.html](attractors.html) | Clifford-, De-Jong- und Rössler-Attraktor als Dichtebild | [docs/attractors.md](docs/attractors.md) |
+| [phyllo.html](phyllo.html) | Sonnenblumenmuster im goldenen Winkel und Fibonacci-Spirale | [docs/phyllo.md](docs/phyllo.md) |
 | [md.html](md.html) | Markdown Converter mit HTML-Vorschau | [docs/md.md](docs/md.md) |
 
 ## Lokal starten
