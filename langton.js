@@ -42,7 +42,7 @@ function initialize() {
 
 function readcolors() {
     var styles = getComputedStyle(document.documentElement);
-    colorwhite = styles.getPropertyValue('--cell-dead').trim();
+    colorwhite = styles.getPropertyValue('--bg-end').trim();
     colorblack = styles.getPropertyValue('--cell-live').trim();
     colorant = styles.getPropertyValue('--ant-color').trim();
 }
