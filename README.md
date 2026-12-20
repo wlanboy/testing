@@ -1,17 +1,34 @@
 # testing
-GitHub Pages site with small browser experiments in HTML, CSS and JavaScript. It contains Game of Life, Collatz sequences, the Lorenz attractor, the Mandelbrot set, Langton's Ant, prime number visualizations and a Markdown converter.
 
-github page for using A record and CAA record
+GitHub Pages Site mit kleinen Browser-Experimenten in HTML, CSS und JavaScript. Es gibt keinen Build-Schritt und keine eigenen Abhängigkeiten. Nur der Markdown Converter lädt zwei Bibliotheken per CDN.
 
-# content
-My private place to test things (most locally) :-)
+Die Domain läuft über einen A-Record und einen CAA-Record.
 
-# pages
-* `index.html`: overview with a link to each page
-* `gol.html`: Game of Life
-* `collatz.html`: Collatz
-* `lorenz.html`: Lorenz attractor
-* `mandel.html`: Mandelbrot
-* `langton.html`: Langton's Ant
-* `primes.html`: Ulam spiral and sieve of Eratosthenes
-* `md.html`: Markdown converter with HTML preview, using showdown and DOMPurify from jsDelivr
+## Seiten
+
+Jede Seite hat eine eigene Beschreibung im Ordner [docs/](docs/).
+
+| Seite | Inhalt | Beschreibung |
+|---|---|---|
+| [index.html](index.html) | Übersicht mit Link zu jeder Seite | |
+| [gol.html](gol.html) | Game of Life | [docs/gol.md](docs/gol.md) |
+| [collatz.html](collatz.html) | Collatz-Folgen als Linienbild | [docs/collatz.md](docs/collatz.md) |
+| [lorenz.html](lorenz.html) | Lorenz-Attraktor mit zwei Bahnen | [docs/lorenz.md](docs/lorenz.md) |
+| [mandel.html](mandel.html) | Mandelbrot-Menge mit Zoom | [docs/mandel.md](docs/mandel.md) |
+| [langton.html](langton.html) | Langton's Ant | [docs/langton.md](docs/langton.md) |
+| [primes.html](primes.html) | Ulam-Spirale und Sieb des Eratosthenes | [docs/primes.md](docs/primes.md) |
+| [md.html](md.html) | Markdown Converter mit HTML-Vorschau | [docs/md.md](docs/md.md) |
+
+## Lokal starten
+
+Die Seiten laufen direkt aus dem Dateisystem. Mit einem Server, zum Beispiel auf einem freien Port:
+
+```bash
+uv run --no-project python -I -m http.server 8765
+```
+
+Danach `http://localhost:8765/` öffnen.
+
+## Lizenz
+
+Siehe [LICENSE](LICENSE).
