@@ -32,6 +32,7 @@ function initialize() {
     document.getElementById('single').oninput = singlehandler;
 
     clearcanvas();
+    startbuttonHandler();
 }
 
 function clearcanvas() {
