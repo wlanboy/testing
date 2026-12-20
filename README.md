@@ -20,6 +20,7 @@ Jede Seite hat eine eigene Beschreibung im Ordner [docs/](docs/).
 | [fourier.html](fourier.html) | Fourier-Epizykel: Kreise zeichnen eine Kurve nach | [docs/fourier.md](docs/fourier.md) |
 | [attractors.html](attractors.html) | Clifford-, De-Jong- und Rössler-Attraktor als Dichtebild | [docs/attractors.md](docs/attractors.md) |
 | [phyllo.html](phyllo.html) | Sonnenblumenmuster im goldenen Winkel und Fibonacci-Spirale | [docs/phyllo.md](docs/phyllo.md) |
+| [grayscott.html](grayscott.html) | Reaktions-Diffusion nach Gray-Scott | [docs/grayscott.md](docs/grayscott.md) |
 | [md.html](md.html) | Markdown Converter mit HTML-Vorschau | [docs/md.md](docs/md.md) |
 
 ## Lokal starten
